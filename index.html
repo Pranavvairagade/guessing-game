@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gusseing Game</title>
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+</head>
+<body>
+            <div class="main-cont">
+                
+                    <h1>Welcome to the Guessing Game!</h1>
+                    <p>Try to guess the number between 1 and 100.</p>
+                    <p id="attep">You will have only 5 attempts</p>
+                    <input id="guessInput" type="number" class="form-control w-50" placeholder="Guess the Number">
+                    <button id="myBtn" onclick="onGuessed()" class="btn btn-primary mr-3">Submit Guess</button>
+                    <br>
+                    <p id="msg"></p>
+
+            </div>
+  <script src="index.js"></script>
+</body>
+</html>

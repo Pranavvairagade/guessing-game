@@ -1,0 +1,32 @@
+
+/* styles.css */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;  /* centers horizontally */
+  align-items: center;      /* centers vertically */
+  background-color: #f8f9fa; /* light background */
+}
+
+.main-cont {
+  text-align: center;       
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#guessInput {
+  margin: 15px auto;        
+  display: block;
+}
+
+.msg {
+  margin-top: 50px;
+  font-size: 3.2em;
+  
+}
