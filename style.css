@@ -15,7 +15,7 @@ body {
 .main-cont {
   text-align: center;       
   padding: 30px;
-  background: white;
+  background: rgb(150, 57, 57);
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
